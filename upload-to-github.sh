@@ -23,12 +23,6 @@ git add .
 echo "Committing changes..."
 git commit -m "Initial commit - AsikJuga-Bookstore Laravel project"
 
-git branch -M main
-
-# Add remote repository
-echo "Adding remote repository..."
-git remote add origin https://github.com/yangmuliateguh/Asikjuga-Bookstore.git
-
 # Push to GitHub (main branch)
 echo "Pushing to GitHub..."
 git push -u origin main
